@@ -106,5 +106,71 @@ Mixing these would break the product, not just the tidiness: a namespace full of
 PDFs you never got wrong would push your actual mistakes out of the top five.
 
 
+---
+
+## Technology Stack
+
+StudyPilot combines modern frontend technologies, backend services, AI integrations, and decentralized storage technologies.
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript |
+| Backend | TypeScript API, Django (reference backend) |
+| Database | Supabase |
+| Authentication | Django JWT, Supabase Google OAuth, Sui Wallet |
+| AI Integration | DeepSeek, OpenAI-compatible API |
+| Decentralized Memory | Walrus, MemWal |
+| Academic Resources | YouTube Data API, Google Books, OpenAlex |
+| Deployment | Vercel |
+
+## Project Objectives
+
+StudyPilot was developed to improve how students organize, understand, and retain academic information.
+
+Its main objectives include:
+
+- Simplifying the process of converting academic materials into interactive learning resources.
+- Helping students identify and improve their academic weaknesses.
+- Providing personalized academic guidance through AI.
+- Supporting continuous learning through persistent study history and progress tracking.
+- Making educational resources easier to discover and access.
+- Creating a connected academic workspace that supports different learning activities in one platform.
+
+## What Makes StudyPilot Different?
+
+Unlike traditional study applications that focus mainly on generating questions or storing notes, StudyPilot combines content generation, academic guidance, performance tracking, and persistent learning memory.
+
+Its memory system makes it possible to use previous learning activities to inform future study sessions. This creates a more personalized learning experience and helps students focus on topics that require additional attention.
+
+## Contribution and Collaboration
+
+StudyPilot is a collaborative software development project involving contributions towards building an AI-powered academic support platform.
+
+The project brings together frontend development, backend engineering, AI integration, authentication, database management, and decentralized storage.
+
+Contributors work together to improve the platform's functionality, reliability, usability, and overall learning experience.
+
+## Future Development
+
+Potential areas for further development include:
+
+- Expanding personalized learning recommendations.
+- Improving the AI Advisor's academic reasoning and contextual responses.
+- Introducing additional learning and assessment formats.
+- Improving accessibility and the mobile learning experience.
+- Expanding academic resource discovery.
+- Enhancing learning analytics and progress visualization.
+- Improving integration with additional educational platforms.
+
+## Acknowledgements
+
+StudyPilot brings together several technologies and services that support its development, including React, Django, Supabase, DeepSeek, Sui, Walrus, MemWal, Vercel, YouTube Data API, Google Books, and OpenAlex.
+
+We acknowledge the developers, maintainers, and communities behind these technologies for making their tools and resources available.
+
+---
+
+**StudyPilot — Making learning more personalized, connected, and meaningful.**
+
 
 
