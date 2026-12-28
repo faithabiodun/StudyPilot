@@ -6,7 +6,7 @@ Advisor, a Resource Hub, Academic Passport onboarding, and full account and
 profile management on top of Django JWT auth, Supabase Google OAuth, and Sui
 wallet sign-in.
 
-It also **remembers**. Every wrong answer, every lecture you convert, every day
+It also **remembers**. Every invalid answer, every lecture you convert, every day
 you study and every half-finished quiz is written to
 [Walrus Memory](https://memory.walrus.xyz) through
 [MemWal](https://github.com/MystenLabs/MemWal), so the app stops being a record
